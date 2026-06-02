@@ -18,7 +18,7 @@ body {
 #form {
     background-color: white;
     width: 35vw;
-    height: 80vh;
+    height: 90vh;
     border-radius: 10px;
 }
 
@@ -74,4 +74,59 @@ body {
     border: 1px solid #6b7280;
     outline: none;
     padding: 5px;
+}
+
+#forgot-password {
+    display: flex;
+    justify-content: flex-end;
+    width: 93%;
+    margin-top: 1vh;
+}
+
+#forgot-password p {
+    font-size: 12px;
+    font-weight: bold;
+    color: #4b24c7;
+    cursor: pointer;
+}
+
+#create-account {
+    width: 85%;
+    margin-left: 3vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 3vh;
+}
+#button-login {
+    width: 100%;
+    background-color: #4b24c7;
+    border-radius: 5px;
+    border: none;
+    height: 7vh;
+    color: white;
+    cursor: pointer;
+}
+#button-create {
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid #acafb5;
+    height: 7vh;
+    color: #4b24c7;
+    cursor: pointer;
+    font-weight: bold;
+}
+#hrs {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    height: 10vh;
+}
+#hrs hr {
+    flex: 1;
+    color: #acafb5;
 }
